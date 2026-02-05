@@ -1,6 +1,6 @@
-# Three.js Demo Starter
+# Three.js BufferGeometry Static Particles
 
-## Demo: https://antonbobrov.github.io/threejs-demo-starter/
+## Demo: https://antonbobrov.github.io/threejs-buffer-geometry-static-particles/
 
 ## Dev config
 
